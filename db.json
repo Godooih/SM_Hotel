@@ -1,0 +1,15 @@
+{
+  "usuario": [
+    {
+      "id": 1,
+      "email": "teste@sm.com",
+      "senha": "123"
+    },
+    {
+      "id": 2,
+      "email": "admin@admin.com",
+      "senha": "123456"
+    }
+  ],
+  "cadastro-usuario": []
+}
